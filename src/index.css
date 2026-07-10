@@ -1,0 +1,334 @@
+body{
+  font-family: sans-serif;
+}
+.nav{
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.divH3{
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+.navLogo{
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.header{
+  background: white;
+  position: sticky;
+  top: 0px;
+}
+.imgMenu{
+  display: none;
+  cursor: pointer;
+}
+.bob1{
+  display: block;
+  cursor: pointer;
+}
+.h1Name{
+  font-size: 40px;
+}
+.divName{
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  gap: 70px;
+  align-items: start;
+}
+.section1{
+  display: flex;
+  align-items: center;
+  max-width: 1200px;
+  margin: auto;
+}
+.section2{
+  max-width: 1200px;
+  margin: auto;
+}
+.img1{
+width: 100%;
+}
+.divIcon{
+  border: 2px solid black;
+  width: fit-content;
+  width: 190px;
+  height: 186px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.divIcon1{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 50px;
+}
+.section3{
+  background-color: black;
+  margin-top: 80px;
+  color: white;
+  padding: 40px 0px;
+}
+.divSec3{
+  max-width: 1200px;
+  margin: auto;
+}
+.diviconName{
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+.divmain{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.divexpr{
+  border: 2px solid gray;
+  padding: 25px;
+  border-radius: 10px;
+}
+.divExperience{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.section4{
+  max-width: 1200px;
+  margin: auto;
+  margin-top: 80px;
+}
+.divAboutMe{
+  width: 50%;
+}
+.divAboutMeAll{
+  display: flex;
+  justify-content: space-between;
+}
+.section5{
+  background: #000;
+  margin-top: 100px;
+  color: white;
+}
+
+.divSection5{
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+.h1Project{
+  font-size: 50px;
+  font-weight: 800;
+}
+.pProject{
+  color: #71717A;
+}
+.divProject1{
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: start;
+}
+.divProjectAll{
+  display: flex;
+  align-items: center;
+}
+.imgPic{
+  display: block;
+}
+.imgPic1{
+  display: none;
+}
+.section6{
+  max-width: 1200px;
+  margin: auto;
+  padding: 30px;
+}
+.divTestAll{
+  box-shadow: 0px 3px 3px 3px rgb(207, 207, 207);
+  padding: 25px 20px;
+  border-radius: 20px;
+  width: 25%;
+  text-align: center;
+}
+.divCardAll{
+  display: flex;
+  justify-content: space-between;
+}
+.section7{
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 100px;
+}
+.input1{
+  height: 40px;
+  width: 90%;
+  font-size: 20px;
+  padding: 0px 25px;
+  border-radius: 5px;
+}
+.divInput{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 500px;
+}
+.textArea{
+  height: 140px;
+  width: 90%;
+  padding: 20px 25px;
+  font-size: 20px;
+  border: 2px solid black;
+  border-radius: 5px;
+}
+.bobImages{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.something{
+  font-weight: 800;
+  font-size: 40px;
+}
+.divspecial{
+  width: 43%;
+  display: flex;
+  flex-direction: column;
+}
+.footer{
+  background: #000;
+}
+.divFooter{
+  max-width: 1200px;
+  margin: auto;
+  padding: 10px ;
+  color: white;
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-between;
+}
+.divLogoWhite{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+
+
+
+@media (max-width:786px){
+  .divLogoWhite{
+    gap: 10px;
+  }
+  .section7{
+    flex-direction: column;
+    margin-top: 40px;
+  }
+  .something{
+    font-size: 30px;
+  }
+  .textArea{
+    width: 85%;
+  }
+  .input1{
+    width: 85%;
+  }
+  .bobImages{
+    flex-direction: column;
+    align-items: start;
+    gap: 10px;
+  }
+  .divspecial{
+    width: 95%;
+  }
+  .divInput{
+    width: 100%;
+  }
+  .divProjectAll{
+    flex-direction: column;
+  }
+  .divTestAll{
+    width: 90%;
+
+  }
+  .divCardAll{
+    flex-direction: column;
+    gap: 20px;
+  }
+  .imgPic1{
+    display: block;
+    margin-top: 35px;
+  }
+  .imgPic{
+    display: none;
+  }
+  .h1Project{
+    font-size: 40px;
+  }
+  .divProject1{
+    width: 100%;
+    gap: 0px;
+  }
+  .h1Name{
+    font-size: 30px;
+  }
+  .divAboutMeAll{
+    flex-direction: column;
+  }
+  .divAboutMe{
+    width: 100%;
+  }
+  .section4{
+    width: 90%;
+  }
+  .divexpr{
+    width: 75%;
+    margin: auto;
+  }
+  .divmain{
+    flex-direction: column;
+    align-items: start;
+  }
+  .h2Name{
+    font-size: 20px;
+  }
+  .divName{
+    width: 100%;
+    gap: 20px;
+  }
+  .section1{
+    align-items: start;
+    flex-direction: column-reverse;
+  }
+  .divH3{
+    display:none;
+  }
+  .imgMenu{
+    display: block;
+  }
+  .header{
+    padding: 0px 15px;
+  }
+  .bob1{
+    display: none;
+  }
+  .divIcon{
+    width: 150px;
+    height: 150px;
+  }
+  .divIcon1{
+    gap: 20px;
+  }
+}
